@@ -1,0 +1,35 @@
+.filter-bar {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.filter-btn {
+  padding: 0.375rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 999px;
+  background: #fff;
+  color: #333;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    border-color 0.15s,
+    color 0.15s;
+
+  &:hover {
+    background: #f0f0f0;
+  }
+}
+
+.filter-btn--active {
+  background: #1a73e8;
+  border-color: #1a73e8;
+  color: #fff;
+
+  &:hover {
+    background: #1557b0;
+    border-color: #1557b0;
+  }
+}
+

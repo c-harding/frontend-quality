@@ -1,0 +1,65 @@
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.58);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.dialog-box {
+  background: #fffdf7;
+  border-radius: 18px;
+  padding: 2rem 2.25rem;
+  width: min(470px, 90vw);
+  border: 3px solid #ffd54f;
+  box-shadow: 0 18px 42px rgba(245, 158, 11, 0.24);
+}
+
+.dialog-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #8d6e63;
+}
+
+.dialog-message {
+  margin: 0 0 1.25rem;
+  color: var(--color-text-muted, #555);
+  font-size: 0.9375rem;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+.btn {
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.btn-secondary {
+  background: #fff3cd;
+  color: #7c4700;
+
+  &:hover {
+    background: #ffe08a;
+  }
+}
+
+.btn-danger {
+  background: #c62828;
+  color: #fff;
+
+  &:hover {
+    background: #b71c1c;
+  }
+}
+

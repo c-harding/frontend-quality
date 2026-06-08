@@ -1,0 +1,68 @@
+import { Task } from './task.model';
+
+export const SEED_TASKS: Task[] = [
+  {
+    id: 1,
+    title: 'Set up CI pipeline',
+    description: 'Configure GitHub Actions to run lint, tests, and build on every pull request.',
+    status: 'done',
+    priority: 'high',
+    timeEstimate: 3,
+  },
+  {
+    id: 2,
+    title: 'Write unit tests for TaskService',
+    description: 'Cover the add, update, delete, and filter methods with Jasmine tests.',
+    status: 'open',
+    priority: 'high',
+    timeEstimate: 4,
+  },
+  {
+    id: 3,
+    title: 'Fix accessible label on search input',
+    description: 'The search field is missing a visible label and aria-label. Screen readers cannot identify it.',
+    status: 'open',
+    priority: 'high',
+    timeEstimate: 1,
+  },
+  {
+    id: 4,
+    title: 'Refactor API client to use HttpClient',
+    description: 'Replace the raw fetch() calls in the data layer with Angular HttpClient.',
+    status: 'open',
+    priority: 'medium',
+    timeEstimate: 5,
+  },
+  {
+    id: 5,
+    title: 'Add loading spinner to task list',
+    description: 'Show a spinner while tasks are being fetched from the backend.',
+    status: 'done',
+    priority: 'medium',
+    timeEstimate: 2,
+  },
+  {
+    id: 6,
+    title: 'Update project README',
+    description: 'Document setup steps, available scripts, and architecture decisions.',
+    status: 'done',
+    priority: 'low',
+    timeEstimate: 2,
+  },
+  {
+    id: 7,
+    title: 'Review pull request #42',
+    description: 'Check the authentication module refactor for correctness and test coverage.',
+    status: 'open',
+    priority: 'medium',
+    timeEstimate: 2,
+  },
+  {
+    id: 8,
+    title: 'Enable TypeScript strict mode',
+    description: 'Turn on strict mode in tsconfig.json and fix all resulting type errors.',
+    status: 'open',
+    priority: 'low',
+    timeEstimate: 6,
+  },
+];
