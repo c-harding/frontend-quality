@@ -4,6 +4,8 @@ This repository is a hands-on frontend quality exercise for the TH Rosenheim cou
 
 Students work on an intentionally flawed Angular starter app during an exercise called **"Fix the Frontend"**.
 
+📄 [Slide handouts (PDF)](https://c-harding.github.io/frontend-quality-talk/main/notes-export.pdf)
+
 The app implements a small **Task Manager (“My Tasks”)** use case and contains realistic issues in TypeScript, linting/formatting, accessibility, and design consistency.
 
 The slides are available at https://github.com/c-harding/frontend-quality-talk.
