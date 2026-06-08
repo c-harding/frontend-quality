@@ -6,6 +6,8 @@ Students work on an intentionally flawed Angular starter app during an exercise 
 
 The app implements a small **Task Manager (“My Tasks”)** use case and contains realistic issues in TypeScript, linting/formatting, accessibility, and design consistency.
 
+The slides are available at https://github.com/c-harding/frontend-quality-talk.
+
 ## Learning goals
 
 By the end of the exercise, students should be able to:
