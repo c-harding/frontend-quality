@@ -92,7 +92,7 @@ Install and scaffold ESLint for Angular:
 
 ```bash
 npm install -D eslint @eslint/js @typescript-eslint/parser @typescript-eslint/eslint-plugin @angular-eslint/eslint-plugin @angular-eslint/eslint-plugin-template @angular-eslint/template-parser angular-eslint
-npm ng g angular-eslint:add-eslint-to-project
+npm run ng g angular-eslint:add-eslint-to-project
 ```
 
 Add scripts in `package.json` under `scripts`:
